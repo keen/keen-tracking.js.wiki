@@ -1,1 +1,1 @@
-* migrating from pre-1.0 to 1.x
+* [migrating from pre-1.0 to 1.x](https://github.com/keen/keen-tracking.js/wiki/Migrating-from-pre-1.0-to-1.x)
